@@ -104,7 +104,7 @@ Example Phase 2 use cases:
 
 ## MCP Endpoint
 
-    https://filament-production-84b7.up.railway.app/mcp
+    https://github.com/DingiDinigi/pharos-agent-trust
 
 Live and accessible. No API key required for read operations.
 

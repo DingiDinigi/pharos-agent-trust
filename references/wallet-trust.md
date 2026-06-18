@@ -1,6 +1,6 @@
 # Pharos Agent Trust — Operation Reference
 
-> MCP Endpoint: https://filament-production-84b7.up.railway.app/mcp
+> MCP Endpoint: https://github.com/DingiDinigi/pharos-agent-trust
 > All operations are read-only. No private key required.
 
 ---

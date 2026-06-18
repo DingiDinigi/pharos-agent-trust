@@ -3,7 +3,7 @@
 > **Skill ID:** pharos-agent-trust
 > **Version:** 1.0.0
 > **License:** MIT-0
-> **MCP Endpoint:** https://filament-production-84b7.up.railway.app/mcp
+> **MCP Endpoint:** https://github.com/DingiDinigi/pharos-agent-trust
 > **Compatible Runtimes:** OpenClaw, Codex, and any MCP-compatible agent runtime
 
 ---
@@ -64,7 +64,7 @@ This skill operates cross-chain. It reads identity signals from the following ne
 
 | Error | Cause | Fix |
 |-------|-------|-----|
-| MCP connection refused | Endpoint unreachable | Verify https://filament-production-84b7.up.railway.app/mcp is accessible |
+| MCP connection refused | Endpoint unreachable | Verify https://github.com/DingiDinigi/pharos-agent-trust is accessible |
 | Tool not found | Wrong tool name | Check tool names exactly as listed in the Capability Index |
 | Invalid address format | Malformed wallet address | Address must be 0x + 40 hex characters (42 chars total) |
 | No data returned | Wallet has no on-chain history | Address may be new or inactive — treat as unknown, not trusted |
